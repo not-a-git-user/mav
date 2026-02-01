@@ -1,2 +1,0 @@
-#make a login system that passes control to the honeypot if unauthorised
-#put ai on the clinet side
