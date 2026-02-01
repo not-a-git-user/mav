@@ -1,2 +1,6 @@
 #make a login system that passes control to the honeypot if unauthorised
 #put ai on the clinet side
+
+
+With --redis: It connects to localhost:6379. It publishes "Nominal" data to the 
+telemetry channel and "Alerts" to the alerts channel.

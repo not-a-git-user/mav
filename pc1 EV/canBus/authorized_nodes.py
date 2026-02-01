@@ -3,7 +3,23 @@ import time
 import random
 import sys
 import threading
+import json
+import os
+import struct  # Required for packing floats
+from datetime import datetime
 from colorama import Fore, Style, init
+
+# Default input file
+INPUT_FILE = "telemetry_full_standardized.json"
+
+# Logging Setup
+LOG_DIR = "sent_logs"
+if not os.path.exists(LOG_DIR):
+    os.makedirs(LOG_DIR)
+
+timestamp_str = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+LOG_FILE = os.path.join(LOG_DIR, f"log_{timestamp_str}.json")
+log_lock = threading.Lock()
 
 try:
     init()
@@ -18,15 +34,27 @@ SENSOR_COLORS = {
     0x300: Fore.BLUE
 }
 
-def sensors(id, interval, limits):
+def log_to_file(entry):
+    with log_lock:
+        with open(LOG_FILE, "a") as f:
+            f.write(json.dumps(entry) + "\n")
+
+def sensors(id, name, interval, limits):
     min_l = limits[0]
     max_l = limits[1]
 
     color = SENSOR_COLORS.get(id, Fore.WHITE)
+    
     while True:
-        safe_value = random.randint(min_l, max_l)
-        data_bytes = safe_value.to_bytes(1, byteorder='big', signed=True)
-        full_data = list(data_bytes) + [0] * 7
+        # 1. Generate a Float
+        raw_value = random.uniform(min_l, max_l)
+        
+        # 2. Pack into 4 bytes (Big Endian Float)
+        # '>f' means: Big-Endian (>), Float (f)
+        data_bytes = struct.pack('>f', raw_value)
+        
+        # 3. Pad with 4 zeros to make a standard 8-byte CAN frame
+        full_data = list(data_bytes) + [0] * 4
 
         msg = can.Message(
             arbitration_id=id,
@@ -34,33 +62,53 @@ def sensors(id, interval, limits):
             is_extended_id=False
         )
 
-        bus.send(msg)
-        print(
-            f"{color}ID = {hex(msg.arbitration_id)}\n"
-            f"Data = {safe_value}\n"
-            f"Interval = {interval}{Style.RESET_ALL}\n"
+        try:
+            bus.send(msg)
+            
+            print(
+                f"{color}Node: {name} ({hex(id)})\n"
+                f"Data: {raw_value:.6f}\n"  # Printing full precision
+                f"Interval: {interval}s{Style.RESET_ALL}\n"
             )
+
+            log_entry = {
+                "timestamp": time.time(),
+                "id": hex(id),
+                "name": name,
+                "value": raw_value,
+                "interval": interval
+            }
+            log_to_file(log_entry)
+
+        except can.CanError:
+            print(f"{Fore.RED}Error sending message for {name}{Style.RESET_ALL}")
+
         time.sleep(interval)
 
 def send_sensors():
+    print(f"Authorized nodes starting... Logging to: {LOG_FILE}")
     
-    print("Authorized nodes sending data...")
-    import json
-    with open("valid_ids.json") as f:
-        valid_ids = json.load(f)
+    try:
+        with open(INPUT_FILE, 'r') as f:
+            valid_ids = json.load(f)
+    except FileNotFoundError:
+        print(f"Error: Could not find {INPUT_FILE}")
+        sys.exit(1)
 
     try:
         for i in valid_ids:
             node_id = int(i['id'], 16) 
+            node_name = i.get('name', 'Unknown')
+            
             threading.Thread(
                 target=sensors, 
-                args=(node_id, i['interval'], i['limits']),
-                daemon=True).start()
+                args=(node_id, node_name, i['interval'], i['limits']),
+                daemon=True
+            ).start()
                 
         while True:
             time.sleep(1)
 
-            
     except KeyboardInterrupt:
         print("\nStopping sensors.")
 
