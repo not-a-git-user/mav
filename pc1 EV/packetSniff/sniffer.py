@@ -11,8 +11,6 @@ client = get_gemini_client()
 # client = get_ai_client()
 last_ai_call = 0
 
-# [BUG FIX] Removed broken/unused Queue class
-# class Queue: ...
 
 parser = argparse.ArgumentParser(description="Network packet sniffer")
 group = parser.add_mutually_exclusive_group(required=True)
@@ -101,15 +99,9 @@ class Packet:
                 else:
                     print('.',end='')
             print("\n" + "-"*20 + "\n")
-#---------------------------------------------------------------------------------------------------------  
-#For a gemini Model
+
 def packet_analyzer(payload):
     global last_ai_call
-    # if not client or (time.time() - last_ai_call < 20):
-    #     return None 
-    #Self notes, chr(b) converts a byte value into its ascii, 32-126 is the printable ascii range for small letters, capital letters and special characters, and if there's anything beyond the range, it may cause the code to fail so its replaced using a .
-    
-    # [BUG FIX] Use the actual payload passed to the function, not the broken Queue
     ascii_packet = "".join(chr(b) if 32 <= b <= 126 else "." for b in payload[:300])
     
     hex_sample = payload[:100].hex()
