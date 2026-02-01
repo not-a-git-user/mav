@@ -175,3 +175,272 @@
 {"timestamp": 1769956461.0809882, "type": "FLOODING", "id": "0x500", "data_value": 106.73210144042969, "extra": {"delta": 0.09911966323852539, "limit": 0.808}}
 {"timestamp": 1769956461.0989852, "type": "FLOODING", "id": "0x700", "data_value": -3.7205770015716553, "extra": {"delta": 0.01910996437072754, "limit": 0.8960000000000001}}
 {"timestamp": 1769956461.5419528, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.1597011834383011, "extra": {"value": 0.1597011834383011, "limits": [0.23, 59.29]}}
+{"timestamp": 1769964668.539526, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": 0.7548880577087402, "extra": null}
+{"timestamp": 1769964668.5396187, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.19468526542186737, "extra": {"value": 0.19468526542186737, "limits": [0.23, 59.29]}}
+{"timestamp": 1769964668.5396948, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 44.428672790527344, "extra": {"value": 44.428672790527344, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769964668.540149, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": 5.165660381317139, "extra": {"value": 5.165660381317139, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769964668.5403523, "type": "FLOODING", "id": "0x400", "data_value": 9.341287612915039, "extra": {"delta": 0.001344919204711914, "limit": 1.368}}
+{"timestamp": 1769964668.5405183, "type": "RANGE_VIOLATION", "id": "0x500", "data_value": -24.763036727905273, "extra": {"value": -24.763036727905273, "limits": [0.042, 359.812]}}
+{"timestamp": 1769964668.5406697, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 42.129398345947266, "extra": {"value": 42.129398345947266, "limits": [0.0, 8.662]}}
+{"timestamp": 1769964668.540836, "type": "FLOODING", "id": "0x700", "data_value": -0.03865961357951164, "extra": {"delta": 0.0014071464538574219, "limit": 0.8960000000000001}}
+{"timestamp": 1769964668.5409741, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": -0.0005296976887620986, "extra": null}
+{"timestamp": 1769964668.5411584, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.00015940669982228428, "extra": {"value": 0.00015940669982228428, "limits": [0.23, 59.29]}}
+{"timestamp": 1769964668.5412393, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 7.9210662841796875, "extra": {"value": 7.9210662841796875, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769964668.5413544, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": 4.668435573577881, "extra": {"value": 4.668435573577881, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769964668.5415149, "type": "FLOODING", "id": "0x400", "data_value": 9.090238571166992, "extra": {"delta": 0.0011625289916992188, "limit": 1.368}}
+{"timestamp": 1769964668.5417175, "type": "FLOODING", "id": "0x500", "data_value": 92.81021118164062, "extra": {"delta": 0.002580881118774414, "limit": 0.808}}
+{"timestamp": 1769964668.5418715, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 143.2738800048828, "extra": {"value": 143.2738800048828, "limits": [0.0, 8.662]}}
+{"timestamp": 1769964668.5419936, "type": "RANGE_VIOLATION", "id": "0x700", "data_value": 31.717252731323242, "extra": {"value": 31.717252731323242, "limits": [-8.662, 8.538]}}
+{"timestamp": 1769964669.0629587, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.18612083792686462, "extra": {"value": 0.18612083792686462, "limits": [0.23, 59.29]}}
+{"timestamp": 1769964669.5528843, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": -9.976253509521484, "extra": {"value": -9.976253509521484, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769964669.5537012, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 249.67417907714844, "extra": {"value": 249.67417907714844, "limits": [0.0, 8.662]}}
+{"timestamp": 1769964669.553759, "type": "RANGE_VIOLATION", "id": "0x700", "data_value": 326.8106994628906, "extra": {"value": 326.8106994628906, "limits": [-8.662, 8.538]}}
+{"timestamp": 1769964669.5637505, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": 7.633244037628174, "extra": null}
+{"timestamp": 1769964669.583877, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.14461666345596313, "extra": {"value": 0.14461666345596313, "limits": [0.23, 59.29]}}
+{"timestamp": 1769964669.6436226, "type": "FLOODING", "id": "0x500", "data_value": 77.02655792236328, "extra": {"delta": 0.09062457084655762, "limit": 0.808}}
+{"timestamp": 1769964669.6437273, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 49.835060119628906, "extra": {"value": 49.835060119628906, "limits": [0.0, 8.662]}}
+{"timestamp": 1769964669.6442308, "type": "FLOODING", "id": "0x500", "data_value": 130.1426239013672, "extra": {"delta": 0.0006082057952880859, "limit": 0.808}}
+{"timestamp": 1769964669.662686, "type": "FLOODING", "id": "0x700", "data_value": -5.634969234466553, "extra": {"delta": 0.018687009811401367, "limit": 0.8960000000000001}}
+{"timestamp": 1769964670.10481, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.05630035698413849, "extra": {"value": 0.05630035698413849, "limits": [0.23, 59.29]}}
+{"timestamp": 1769964670.5545442, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": -4.1965837478637695, "extra": {"value": -4.1965837478637695, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769964670.5547533, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 10.08764934539795, "extra": {"value": 10.08764934539795, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769964670.5551245, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": 11.167553901672363, "extra": {"value": 11.167553901672363, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769964670.5552552, "type": "FLOODING", "id": "0x400", "data_value": 12.767365455627441, "extra": {"delta": 0.30231785774230957, "limit": 1.368}}
+{"timestamp": 1769964670.5636442, "type": "FLOODING", "id": "0x400", "data_value": 2.116212844848633, "extra": {"delta": 0.008388996124267578, "limit": 1.368}}
+{"timestamp": 1769964670.5638468, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 9.518330574035645, "extra": {"value": 9.518330574035645, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769964670.5646224, "type": "RANGE_VIOLATION", "id": "0x700", "data_value": 11.97464370727539, "extra": {"value": 11.97464370727539, "limits": [-8.662, 8.538]}}
+{"timestamp": 1769964670.5646856, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 109.03409576416016, "extra": {"value": 109.03409576416016, "limits": [0.0, 8.662]}}
+{"timestamp": 1769964670.5847425, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": 0.013096134178340435, "extra": null}
+{"timestamp": 1769964670.625673, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.20890522003173828, "extra": {"value": 0.20890522003173828, "limits": [0.23, 59.29]}}
+{"timestamp": 1769964670.6446843, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": -7.958476635394618e-05, "extra": {"value": -7.958476635394618e-05, "limits": [0.23, 59.29]}}
+{"timestamp": 1769964670.6454675, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": -0.0008070819894783199, "extra": null}
+{"timestamp": 1769964670.7446496, "type": "RANGE_VIOLATION", "id": "0x500", "data_value": -30.706377029418945, "extra": {"value": -30.706377029418945, "limits": [0.042, 359.812]}}
+{"timestamp": 1769964670.7446883, "type": "FLOODING", "id": "0x500", "data_value": 112.86186218261719, "extra": {"delta": 0.181013822555542, "limit": 0.808}}
+{"timestamp": 1769964670.7448626, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 87.36530303955078, "extra": {"value": 87.36530303955078, "limits": [0.0, 8.662]}}
+{"timestamp": 1769964670.7837603, "type": "FLOODING", "id": "0x700", "data_value": 1.1387590169906616, "extra": {"delta": 0.03902769088745117, "limit": 0.8960000000000001}}
+{"timestamp": 1769965298.4817255, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": -4.421953201293945, "extra": null}
+{"timestamp": 1769965298.481823, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.1721455305814743, "extra": {"value": 0.1721455305814743, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965298.4820404, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 39.348934173583984, "extra": {"value": 39.348934173583984, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965298.4821367, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": -7.9363884925842285, "extra": {"value": -7.9363884925842285, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965298.4822807, "type": "FLOODING", "id": "0x400", "data_value": 23.298124313354492, "extra": {"delta": 0.0011413097381591797, "limit": 1.368}}
+{"timestamp": 1769965298.482394, "type": "RANGE_VIOLATION", "id": "0x500", "data_value": -29.552387237548828, "extra": {"value": -29.552387237548828, "limits": [0.042, 359.812]}}
+{"timestamp": 1769965298.482547, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 43.50006103515625, "extra": {"value": 43.50006103515625, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965298.482632, "type": "FLOODING", "id": "0x700", "data_value": -0.021819721907377243, "extra": {"delta": 0.0009944438934326172, "limit": 0.8960000000000001}}
+{"timestamp": 1769965298.4827657, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": -0.001087434240616858, "extra": null}
+{"timestamp": 1769965298.4828458, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": -4.849455217481591e-05, "extra": {"value": -4.849455217481591e-05, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965298.4829476, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": -3.1850554943084717, "extra": {"value": -3.1850554943084717, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965298.483231, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": -2.9897308349609375, "extra": {"value": -2.9897308349609375, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965298.4834273, "type": "FLOODING", "id": "0x400", "data_value": 15.690199851989746, "extra": {"delta": 0.001146554946899414, "limit": 1.368}}
+{"timestamp": 1769965298.483821, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 68.75289154052734, "extra": {"value": 68.75289154052734, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965298.4839427, "type": "RANGE_VIOLATION", "id": "0x700", "data_value": 150.0627899169922, "extra": {"value": 150.0627899169922, "limits": [-8.662, 8.538]}}
+{"timestamp": 1769965298.4839768, "type": "FLOODING", "id": "0x500", "data_value": 94.43377685546875, "extra": {"delta": 0.0024170875549316406, "limit": 0.808}}
+{"timestamp": 1769965299.0056565, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.2042347639799118, "extra": {"value": 0.2042347639799118, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965299.4957712, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 42.43069076538086, "extra": {"value": 42.43069076538086, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965299.496033, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 79.64109802246094, "extra": {"value": 79.64109802246094, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965299.4963195, "type": "RANGE_VIOLATION", "id": "0x700", "data_value": 357.5912170410156, "extra": {"value": 357.5912170410156, "limits": [-8.662, 8.538]}}
+{"timestamp": 1769965299.5046868, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": 2.924543857574463, "extra": null}
+{"timestamp": 1769965299.5264225, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.09274199604988098, "extra": {"value": 0.09274199604988098, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965299.5857534, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 106.9767837524414, "extra": {"value": 106.9767837524414, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965299.5857992, "type": "FLOODING", "id": "0x500", "data_value": 16.47214698791504, "extra": {"delta": 0.09013628959655762, "limit": 0.808}}
+{"timestamp": 1769965299.5864117, "type": "FLOODING", "id": "0x500", "data_value": 71.61371612548828, "extra": {"delta": 0.0006124973297119141, "limit": 0.808}}
+{"timestamp": 1769965299.604741, "type": "FLOODING", "id": "0x700", "data_value": 1.7508752346038818, "extra": {"delta": 0.018652677536010742, "limit": 0.8960000000000001}}
+{"timestamp": 1769965448.2049878, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": 3.2761096954345703, "extra": null}
+{"timestamp": 1769965448.205111, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": -0.04176272824406624, "extra": {"value": -0.04176272824406624, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965448.2053523, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": -8.842924118041992, "extra": {"value": -8.842924118041992, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965448.2055018, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": -10.36839771270752, "extra": {"value": -10.36839771270752, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965448.7264497, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.02246182970702648, "extra": {"value": 0.02246182970702648, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965449.2168326, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 24.26271629333496, "extra": {"value": 24.26271629333496, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965449.226795, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": -7.603809356689453, "extra": null}
+{"timestamp": 1769965449.2470827, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.12406083196401596, "extra": {"value": 0.12406083196401596, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965449.767831, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.016415303573012352, "extra": {"value": 0.016415303573012352, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965450.217986, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": -9.91479778289795, "extra": {"value": -9.91479778289795, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965450.2277293, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": -40.796504974365234, "extra": {"value": -40.796504974365234, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965450.247726, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": -3.012939453125, "extra": null}
+{"timestamp": 1769965450.288703, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": -0.017901495099067688, "extra": {"value": -0.017901495099067688, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965450.8095956, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.167723149061203, "extra": {"value": 0.167723149061203, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965597.0910385, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": -54.188682556152344, "extra": {"value": -54.188682556152344, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965597.09121, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": -0.6138971447944641, "extra": {"value": -0.6138971447944641, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965597.0913842, "type": "FLOODING", "id": "0x400", "data_value": 4.3502655029296875, "extra": {"delta": 0.0009415149688720703, "limit": 1.368}}
+{"timestamp": 1769965597.0915399, "type": "FLOODING", "id": "0x500", "data_value": 28.892074584960938, "extra": {"delta": 0.0008699893951416016, "limit": 0.808}}
+{"timestamp": 1769965597.0917752, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 82.58124542236328, "extra": {"value": 82.58124542236328, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965597.0918832, "type": "UNAUTHORIZED_NODE", "id": "0x700", "data_value": -0.02781333588063717, "extra": null}
+{"timestamp": 1769965597.0920234, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": -0.0009419829002581537, "extra": null}
+{"timestamp": 1769965597.092255, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.0007306010229513049, "extra": {"value": 0.0007306010229513049, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965597.0924397, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 2.3332467079162598, "extra": {"value": 2.3332467079162598, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965597.092585, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": 0.9925612211227417, "extra": {"value": 0.9925612211227417, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965597.0927494, "type": "FLOODING", "id": "0x400", "data_value": 12.393486976623535, "extra": {"delta": 0.0013651847839355469, "limit": 1.368}}
+{"timestamp": 1769965597.0928073, "type": "FLOODING", "id": "0x500", "data_value": 152.20216369628906, "extra": {"delta": 0.0012674331665039062, "limit": 0.808}}
+{"timestamp": 1769965597.093009, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 127.94831848144531, "extra": {"value": 127.94831848144531, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965597.0930898, "type": "UNAUTHORIZED_NODE", "id": "0x700", "data_value": 294.109375, "extra": null}
+{"timestamp": 1769965598.1045685, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 48.784156799316406, "extra": {"value": 48.784156799316406, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965598.1046875, "type": "UNAUTHORIZED_NODE", "id": "0x700", "data_value": 149.2549285888672, "extra": null}
+{"timestamp": 1769965598.1048436, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 145.0189666748047, "extra": {"value": 145.0189666748047, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965598.193673, "type": "FLOODING", "id": "0x500", "data_value": 53.42478942871094, "extra": {"delta": 0.09041905403137207, "limit": 0.808}}
+{"timestamp": 1769965598.1938138, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 37.02064514160156, "extra": {"value": 37.02064514160156, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965598.1946216, "type": "FLOODING", "id": "0x500", "data_value": 151.41473388671875, "extra": {"delta": 0.0009486675262451172, "limit": 0.808}}
+{"timestamp": 1769965598.1947453, "type": "UNAUTHORIZED_NODE", "id": "0x700", "data_value": -0.03134922310709953, "extra": null}
+{"timestamp": 1769965599.104668, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": 0.4464508891105652, "extra": {"value": 0.4464508891105652, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965599.1056943, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": -7.374903202056885, "extra": {"value": -7.374903202056885, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965599.105726, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": -4.32365608215332, "extra": {"value": -4.32365608215332, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965599.1058254, "type": "FLOODING", "id": "0x400", "data_value": 9.265986442565918, "extra": {"delta": 0.30197787284851074, "limit": 1.368}}
+{"timestamp": 1769965599.1157196, "type": "FLOODING", "id": "0x400", "data_value": 11.33767318725586, "extra": {"delta": 0.009894132614135742, "limit": 1.368}}
+{"timestamp": 1769965599.1157885, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 223.39988708496094, "extra": {"value": 223.39988708496094, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965599.1159015, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 9.172449111938477, "extra": {"value": 9.172449111938477, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965599.1160214, "type": "UNAUTHORIZED_NODE", "id": "0x700", "data_value": 168.75344848632812, "extra": null}
+{"timestamp": 1769965599.1957161, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": -0.0005291055422276258, "extra": {"value": -0.0005291055422276258, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965599.1959546, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": -0.0009106615325435996, "extra": null}
+{"timestamp": 1769965599.2946887, "type": "RANGE_VIOLATION", "id": "0x500", "data_value": -39.719356536865234, "extra": {"value": -39.719356536865234, "limits": [0.042, 359.812]}}
+{"timestamp": 1769965599.294765, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 81.1073989868164, "extra": {"value": 81.1073989868164, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965599.2956622, "type": "FLOODING", "id": "0x500", "data_value": 86.70755767822266, "extra": {"delta": 0.18193745613098145, "limit": 0.808}}
+{"timestamp": 1769965599.2957687, "type": "UNAUTHORIZED_NODE", "id": "0x700", "data_value": -0.031737204641103745, "extra": null}
+{"timestamp": 1769965719.445237, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": 57.48140335083008, "extra": {"value": 57.48140335083008, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965719.4460847, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": -8.538604736328125, "extra": {"value": -8.538604736328125, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965719.4464173, "type": "FLOODING", "id": "0x400", "data_value": 9.148563385009766, "extra": {"delta": 0.001922607421875, "limit": 1.368}}
+{"timestamp": 1769965719.4465854, "type": "FLOODING", "id": "0x500", "data_value": 15.754805564880371, "extra": {"delta": 0.0017905235290527344, "limit": 0.808}}
+{"timestamp": 1769965719.4470375, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 71.09016418457031, "extra": {"value": 71.09016418457031, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965719.447297, "type": "UNAUTHORIZED_NODE", "id": "0x700", "data_value": -0.018010489642620087, "extra": null}
+{"timestamp": 1769965719.4476032, "type": "UNAUTHORIZED_NODE", "id": "0x0", "data_value": -0.001153161283582449, "extra": null}
+{"timestamp": 1769965719.4478583, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 0.00020841878722421825, "extra": {"value": 0.00020841878722421825, "limits": [0.23, 59.29]}}
+{"timestamp": 1769965719.4479876, "type": "RANGE_VIOLATION", "id": "0x200", "data_value": -5.657607555389404, "extra": {"value": -5.657607555389404, "limits": [-0.334, 0.28]}}
+{"timestamp": 1769965719.448125, "type": "RANGE_VIOLATION", "id": "0x300", "data_value": 1.901064395904541, "extra": {"value": 1.901064395904541, "limits": [-0.067, 0.114]}}
+{"timestamp": 1769965719.448299, "type": "FLOODING", "id": "0x400", "data_value": 10.599230766296387, "extra": {"delta": 0.0018815994262695312, "limit": 1.368}}
+{"timestamp": 1769965719.4485412, "type": "FLOODING", "id": "0x500", "data_value": 151.67237854003906, "extra": {"delta": 0.001955747604370117, "limit": 0.808}}
+{"timestamp": 1769965719.448687, "type": "RANGE_VIOLATION", "id": "0x600", "data_value": 94.91350555419922, "extra": {"value": 94.91350555419922, "limits": [0.0, 8.662]}}
+{"timestamp": 1769965719.4488478, "type": "UNAUTHORIZED_NODE", "id": "0x700", "data_value": 117.36564636230469, "extra": null}
+{"timestamp": 1769966558.0868714, "type": "MISSING_SLOT", "id": "0x100", "data_value": 36.78321838378906, "extra": {"delta": 40.181114196777344, "limit": 0.75}}
+{"timestamp": 1769966558.0870993, "type": "MISSING_SLOT", "id": "0x201", "data_value": 0.1878124177455902, "extra": {"delta": 40.28522491455078, "limit": 1.6500000000000001}}
+{"timestamp": 1769966558.0871992, "type": "MISSING_SLOT", "id": "0x202", "data_value": 0.017189908772706985, "extra": {"delta": 40.15534067153931, "limit": 2.265}}
+{"timestamp": 1769966558.0872655, "type": "MISSING_SLOT", "id": "0x203", "data_value": -149.63876342773438, "extra": {"delta": 41.26743507385254, "limit": 2.565}}
+{"timestamp": 1769966558.087542, "type": "MISSING_SLOT", "id": "0x301", "data_value": 21.509836196899414, "extra": {"delta": 40.646728515625, "limit": 1.5150000000000001}}
+{"timestamp": 1769966558.0876245, "type": "MISSING_SLOT", "id": "0x302", "data_value": 7.065302848815918, "extra": {"delta": 40.08233690261841, "limit": 1.3800000000000001}}
+{"timestamp": 1769966558.0878127, "type": "MISSING_SLOT", "id": "0x150", "data_value": 55.70085906982422, "extra": {"delta": 40.64502763748169, "limit": 1.5150000000000001}}
+{"timestamp": 1769966558.0880215, "type": "MISSING_SLOT", "id": "0x160", "data_value": -9.339881896972656, "extra": {"delta": 40.66512131690979, "limit": 3.0149999999999997}}
+{"timestamp": 1769966558.0882196, "type": "MISSING_SLOT", "id": "0x161", "data_value": 29.137720108032227, "extra": {"delta": 40.644282817840576, "limit": 3.0300000000000002}}
+{"timestamp": 1769966558.0883596, "type": "MISSING_SLOT", "id": "0x171", "data_value": -57.946231842041016, "extra": {"delta": 40.285558223724365, "limit": 1.6500000000000001}}
+{"timestamp": 1769966558.088472, "type": "MISSING_SLOT", "id": "0x172", "data_value": 69.21936798095703, "extra": {"delta": 40.28573942184448, "limit": 1.6500000000000001}}
+{"timestamp": 1769966558.0886035, "type": "MISSING_SLOT", "id": "0x173", "data_value": -0.021061774343252182, "extra": {"delta": 40.28479218482971, "limit": 1.6500000000000001}}
+{"timestamp": 1769966558.0888312, "type": "MISSING_SLOT", "id": "0x181", "data_value": -0.0006149009568616748, "extra": {"delta": 40.48372745513916, "limit": 3.1500000000000004}}
+{"timestamp": 1769966558.088916, "type": "MISSING_SLOT", "id": "0x182", "data_value": 0.00017882024985738099, "extra": {"delta": 40.484047651290894, "limit": 3.1500000000000004}}
+{"timestamp": 1769966558.089152, "type": "MISSING_SLOT", "id": "0x191", "data_value": -5.163756370544434, "extra": {"delta": 40.666457653045654, "limit": 3.0149999999999997}}
+{"timestamp": 1769966558.0892057, "type": "MISSING_SLOT", "id": "0x192", "data_value": -5.260662078857422, "extra": {"delta": 40.665534257888794, "limit": 3.0149999999999997}}
+{"timestamp": 1769966558.089392, "type": "MISSING_SLOT", "id": "0x193", "data_value": 9.515583038330078, "extra": {"delta": 40.66743087768555, "limit": 3.0149999999999997}}
+{"timestamp": 1769966558.0896592, "type": "MISSING_SLOT", "id": "0x221", "data_value": 2.829745292663574, "extra": {"delta": 40.285900831222534, "limit": 1.6500000000000001}}
+{"timestamp": 1769966558.0897546, "type": "MISSING_SLOT", "id": "0x222", "data_value": 156.5061798095703, "extra": {"delta": 40.64600896835327, "limit": 1.5150000000000001}}
+{"timestamp": 1769966558.0900695, "type": "MISSING_SLOT", "id": "0x223", "data_value": 265.8659362792969, "extra": {"delta": 40.646236181259155, "limit": 1.5150000000000001}}
+{"timestamp": 1769966743.1041389, "type": "MISSING_SLOT", "id": "0x100", "data_value": 25.939016342163086, "extra": {"delta": 27.228216648101807, "limit": 0.75}}
+{"timestamp": 1769966743.10448, "type": "MISSING_SLOT", "id": "0x201", "data_value": -0.04202323779463768, "extra": {"delta": 27.129018545150757, "limit": 1.6500000000000001}}
+{"timestamp": 1769966743.1046386, "type": "MISSING_SLOT", "id": "0x202", "data_value": 0.08067683130502701, "extra": {"delta": 28.230942964553833, "limit": 2.265}}
+{"timestamp": 1769966743.1051052, "type": "MISSING_SLOT", "id": "0x203", "data_value": 124.98192596435547, "extra": {"delta": 28.231185913085938, "limit": 2.565}}
+{"timestamp": 1769966743.1054375, "type": "MISSING_SLOT", "id": "0x301", "data_value": 307.4328308105469, "extra": {"delta": 27.2185115814209, "limit": 1.5150000000000001}}
+{"timestamp": 1769966743.105621, "type": "MISSING_SLOT", "id": "0x302", "data_value": 8.199682235717773, "extra": {"delta": 27.30710744857788, "limit": 1.3800000000000001}}
+{"timestamp": 1769966743.105854, "type": "MISSING_SLOT", "id": "0x150", "data_value": -52.783203125, "extra": {"delta": 27.21808409690857, "limit": 1.5150000000000001}}
+{"timestamp": 1769966743.1059816, "type": "MISSING_SLOT", "id": "0x160", "data_value": -8.054632186889648, "extra": {"delta": 28.231250047683716, "limit": 3.0149999999999997}}
+{"timestamp": 1769966743.106295, "type": "MISSING_SLOT", "id": "0x161", "data_value": 0.9323302507400513, "extra": {"delta": 28.23140811920166, "limit": 3.0300000000000002}}
+{"timestamp": 1769966743.1065133, "type": "MISSING_SLOT", "id": "0x171", "data_value": -35.668296813964844, "extra": {"delta": 27.128766536712646, "limit": 1.6500000000000001}}
+{"timestamp": 1769966743.106653, "type": "MISSING_SLOT", "id": "0x172", "data_value": 74.35115051269531, "extra": {"delta": 27.12886118888855, "limit": 1.6500000000000001}}
+{"timestamp": 1769966743.1068544, "type": "MISSING_SLOT", "id": "0x173", "data_value": -0.007165747694671154, "extra": {"delta": 27.128134965896606, "limit": 1.6500000000000001}}
+{"timestamp": 1769966743.1069598, "type": "MISSING_SLOT", "id": "0x181", "data_value": -0.0008360558422282338, "extra": {"delta": 28.23167848587036, "limit": 3.1500000000000004}}
+{"timestamp": 1769966743.107081, "type": "MISSING_SLOT", "id": "0x182", "data_value": -0.0002984683960676193, "extra": {"delta": 28.231669425964355, "limit": 3.1500000000000004}}
+{"timestamp": 1769966743.1073062, "type": "MISSING_SLOT", "id": "0x191", "data_value": 4.54636287689209, "extra": {"delta": 28.23170781135559, "limit": 3.0149999999999997}}
+{"timestamp": 1769966743.1074224, "type": "MISSING_SLOT", "id": "0x192", "data_value": -6.252807140350342, "extra": {"delta": 28.231707334518433, "limit": 3.0149999999999997}}
+{"timestamp": 1769966743.1075068, "type": "MISSING_SLOT", "id": "0x193", "data_value": 13.276264190673828, "extra": {"delta": 28.231434106826782, "limit": 3.0149999999999997}}
+{"timestamp": 1769966743.107642, "type": "MISSING_SLOT", "id": "0x221", "data_value": 140.26182556152344, "extra": {"delta": 27.128859996795654, "limit": 1.6500000000000001}}
+{"timestamp": 1769966743.10778, "type": "MISSING_SLOT", "id": "0x222", "data_value": 199.7728271484375, "extra": {"delta": 27.219313144683838, "limit": 1.5150000000000001}}
+{"timestamp": 1769966743.1078498, "type": "MISSING_SLOT", "id": "0x223", "data_value": 128.04603576660156, "extra": {"delta": 27.21933126449585, "limit": 1.5150000000000001}}
+{"timestamp": 1769966848.3314228, "type": "UNAUTHORIZED_NODE", "id": "0x1800", "data_value": 11.293107986450195, "extra": null}
+{"timestamp": 1769966849.3328865, "type": "UNAUTHORIZED_NODE", "id": "0x1800", "data_value": -44.32075881958008, "extra": null}
+{"timestamp": 1769966850.3343573, "type": "UNAUTHORIZED_NODE", "id": "0x1800", "data_value": -76.46409606933594, "extra": null}
+{"timestamp": 1769966851.3358347, "type": "UNAUTHORIZED_NODE", "id": "0x1800", "data_value": 86.25970458984375, "extra": null}
+{"timestamp": 1769966858.8623471, "type": "MISSING_SLOT", "id": "0x301", "data_value": 233.96966552734375, "extra": {"delta": 13.958194971084595, "limit": 1.5150000000000001}}
+{"timestamp": 1769966858.9638329, "type": "FLOODING", "id": "0x301", "data_value": 357.814697265625, "extra": {"delta": 0.1014857292175293, "limit": 0.808}}
+{"timestamp": 1769966859.065409, "type": "FLOODING", "id": "0x301", "data_value": 248.94808959960938, "extra": {"delta": 0.10157608985900879, "limit": 0.808}}
+{"timestamp": 1769966859.1669164, "type": "FLOODING", "id": "0x301", "data_value": 81.51667785644531, "extra": {"delta": 0.10150742530822754, "limit": 0.808}}
+{"timestamp": 1769966859.2686834, "type": "FLOODING", "id": "0x301", "data_value": 87.95117950439453, "extra": {"delta": 0.10176706314086914, "limit": 0.808}}
+{"timestamp": 1769966859.3701775, "type": "FLOODING", "id": "0x301", "data_value": 219.89418029785156, "extra": {"delta": 0.10149407386779785, "limit": 0.808}}
+{"timestamp": 1769966859.471709, "type": "FLOODING", "id": "0x301", "data_value": 357.16070556640625, "extra": {"delta": 0.1015315055847168, "limit": 0.808}}
+{"timestamp": 1769966859.5731337, "type": "FLOODING", "id": "0x301", "data_value": 223.01051330566406, "extra": {"delta": 0.1014246940612793, "limit": 0.808}}
+{"timestamp": 1769966859.6746817, "type": "FLOODING", "id": "0x301", "data_value": 18.3441219329834, "extra": {"delta": 0.1015479564666748, "limit": 0.808}}
+{"timestamp": 1769966859.7762175, "type": "FLOODING", "id": "0x301", "data_value": 88.24048614501953, "extra": {"delta": 0.10153579711914062, "limit": 0.808}}
+{"timestamp": 1769966859.8776588, "type": "FLOODING", "id": "0x301", "data_value": 5.454989433288574, "extra": {"delta": 0.1014413833618164, "limit": 0.808}}
+{"timestamp": 1769966859.9791868, "type": "FLOODING", "id": "0x301", "data_value": 335.0888671875, "extra": {"delta": 0.10152792930603027, "limit": 0.808}}
+{"timestamp": 1769966860.080928, "type": "FLOODING", "id": "0x301", "data_value": 247.25924682617188, "extra": {"delta": 0.10174131393432617, "limit": 0.808}}
+{"timestamp": 1769966860.182451, "type": "FLOODING", "id": "0x301", "data_value": 315.37054443359375, "extra": {"delta": 0.10152292251586914, "limit": 0.808}}
+{"timestamp": 1769966860.283968, "type": "FLOODING", "id": "0x301", "data_value": 87.72024536132812, "extra": {"delta": 0.1015169620513916, "limit": 0.808}}
+{"timestamp": 1769966860.3854203, "type": "FLOODING", "id": "0x301", "data_value": 90.96755981445312, "extra": {"delta": 0.10145235061645508, "limit": 0.808}}
+{"timestamp": 1769966860.486938, "type": "FLOODING", "id": "0x301", "data_value": 42.721309661865234, "extra": {"delta": 0.1015176773071289, "limit": 0.808}}
+{"timestamp": 1769966860.5884287, "type": "FLOODING", "id": "0x301", "data_value": 34.840782165527344, "extra": {"delta": 0.10149073600769043, "limit": 0.808}}
+{"timestamp": 1769966874.3012908, "type": "MISSING_SLOT", "id": "0x100", "data_value": 48.14531707763672, "extra": {"delta": 29.408297300338745, "limit": 0.75}}
+{"timestamp": 1769966874.3014069, "type": "MISSING_SLOT", "id": "0x201", "data_value": -0.33085328340530396, "extra": {"delta": 29.30734133720398, "limit": 1.6500000000000001}}
+{"timestamp": 1769966874.301693, "type": "MISSING_SLOT", "id": "0x202", "data_value": 0.08786097913980484, "extra": {"delta": 30.4102566242218, "limit": 2.265}}
+{"timestamp": 1769966874.3020256, "type": "MISSING_SLOT", "id": "0x203", "data_value": -161.36880493164062, "extra": {"delta": 30.410510540008545, "limit": 2.565}}
+{"timestamp": 1769966874.3022263, "type": "MISSING_SLOT", "id": "0x301", "data_value": 79.22334289550781, "extra": {"delta": 13.713797569274902, "limit": 1.5150000000000001}}
+{"timestamp": 1769966874.3023522, "type": "MISSING_SLOT", "id": "0x302", "data_value": 3.502197742462158, "extra": {"delta": 29.486358165740967, "limit": 1.3800000000000001}}
+{"timestamp": 1769966874.302504, "type": "MISSING_SLOT", "id": "0x150", "data_value": -2.9971227645874023, "extra": {"delta": 29.396753549575806, "limit": 1.5150000000000001}}
+{"timestamp": 1769966874.3026052, "type": "MISSING_SLOT", "id": "0x160", "data_value": -0.5087772011756897, "extra": {"delta": 30.410364627838135, "limit": 3.0149999999999997}}
+{"timestamp": 1769966874.3029997, "type": "MISSING_SLOT", "id": "0x161", "data_value": 39.309425354003906, "extra": {"delta": 30.410553216934204, "limit": 3.0300000000000002}}
+{"timestamp": 1769966874.303137, "type": "MISSING_SLOT", "id": "0x171", "data_value": 51.25741958618164, "extra": {"delta": 29.3072247505188, "limit": 1.6500000000000001}}
+{"timestamp": 1769966874.3032978, "type": "MISSING_SLOT", "id": "0x172", "data_value": 49.833587646484375, "extra": {"delta": 29.306622982025146, "limit": 1.6500000000000001}}
+{"timestamp": 1769966874.3034751, "type": "MISSING_SLOT", "id": "0x173", "data_value": -0.01674615405499935, "extra": {"delta": 29.307470560073853, "limit": 1.6500000000000001}}
+{"timestamp": 1769966874.3037038, "type": "MISSING_SLOT", "id": "0x181", "data_value": -0.0009220379288308322, "extra": {"delta": 30.410542488098145, "limit": 3.1500000000000004}}
+{"timestamp": 1769966874.3038328, "type": "MISSING_SLOT", "id": "0x182", "data_value": 0.0004144602862652391, "extra": {"delta": 30.410512685775757, "limit": 3.1500000000000004}}
+{"timestamp": 1769966874.3040717, "type": "MISSING_SLOT", "id": "0x191", "data_value": 6.36471700668335, "extra": {"delta": 30.41034960746765, "limit": 3.0149999999999997}}
+{"timestamp": 1769966874.3042035, "type": "MISSING_SLOT", "id": "0x192", "data_value": 1.4331294298171997, "extra": {"delta": 30.41030526161194, "limit": 3.0149999999999997}}
+{"timestamp": 1769966874.3043954, "type": "MISSING_SLOT", "id": "0x193", "data_value": 14.241140365600586, "extra": {"delta": 30.410306930541992, "limit": 3.0149999999999997}}
+{"timestamp": 1769966874.3046653, "type": "MISSING_SLOT", "id": "0x221", "data_value": 160.25892639160156, "extra": {"delta": 29.308871269226074, "limit": 1.6500000000000001}}
+{"timestamp": 1769966874.3047633, "type": "MISSING_SLOT", "id": "0x222", "data_value": 130.2992706298828, "extra": {"delta": 29.39815330505371, "limit": 1.5150000000000001}}
+{"timestamp": 1769966874.3049302, "type": "MISSING_SLOT", "id": "0x223", "data_value": 98.55470275878906, "extra": {"delta": 29.398065090179443, "limit": 1.5150000000000001}}
+{"timestamp": 1769966878.574745, "type": "FLOODING", "id": "0x161", "data_value": 26.25055694580078, "extra": {"delta": 0.22497773170471191, "limit": 1.616}}
+{"timestamp": 1769966878.7773497, "type": "FLOODING", "id": "0x161", "data_value": 16.793758392333984, "extra": {"delta": 0.2026047706604004, "limit": 1.616}}
+{"timestamp": 1769966878.9800234, "type": "FLOODING", "id": "0x161", "data_value": 27.49030113220215, "extra": {"delta": 0.20267367362976074, "limit": 1.616}}
+{"timestamp": 1769966879.182706, "type": "FLOODING", "id": "0x161", "data_value": 0.2125483602285385, "extra": {"delta": 0.2026827335357666, "limit": 1.616}}
+{"timestamp": 1769966879.3852022, "type": "FLOODING", "id": "0x161", "data_value": 20.0578670501709, "extra": {"delta": 0.20249605178833008, "limit": 1.616}}
+{"timestamp": 1769966879.5878305, "type": "FLOODING", "id": "0x161", "data_value": 30.56864356994629, "extra": {"delta": 0.20262837409973145, "limit": 1.616}}
+{"timestamp": 1769966879.7907126, "type": "FLOODING", "id": "0x161", "data_value": 25.01112174987793, "extra": {"delta": 0.2028820514678955, "limit": 1.616}}
+{"timestamp": 1769966879.993251, "type": "FLOODING", "id": "0x161", "data_value": 28.055944442749023, "extra": {"delta": 0.20253849029541016, "limit": 1.616}}
+{"timestamp": 1769966880.1958632, "type": "FLOODING", "id": "0x161", "data_value": 18.45096206665039, "extra": {"delta": 0.20261216163635254, "limit": 1.616}}
+{"timestamp": 1769966880.3718657, "type": "FLOODING", "id": "0x161", "data_value": 34.99374008178711, "extra": {"delta": 0.17600250244140625, "limit": 1.616}}
+{"timestamp": 1769966880.3983603, "type": "FLOODING", "id": "0x161", "data_value": 12.218647956848145, "extra": {"delta": 0.026494503021240234, "limit": 1.616}}
+{"timestamp": 1769966880.600907, "type": "FLOODING", "id": "0x161", "data_value": 2.011998176574707, "extra": {"delta": 0.2025468349456787, "limit": 1.616}}
+{"timestamp": 1769966880.8035119, "type": "FLOODING", "id": "0x161", "data_value": 33.72481918334961, "extra": {"delta": 0.2026047706604004, "limit": 1.616}}
+{"timestamp": 1769966881.0059445, "type": "FLOODING", "id": "0x161", "data_value": 4.162312984466553, "extra": {"delta": 0.20243263244628906, "limit": 1.616}}
+{"timestamp": 1769966881.2085283, "type": "FLOODING", "id": "0x161", "data_value": 20.657299041748047, "extra": {"delta": 0.20258378982543945, "limit": 1.616}}
+{"timestamp": 1769966882.3943958, "type": "FLOODING", "id": "0x161", "data_value": 28.885704040527344, "extra": {"delta": 1.1858675479888916, "limit": 1.616}}
+{"timestamp": 1769966882.9110827, "type": "UNAUTHORIZED_NODE", "id": "0x1800", "data_value": -8.50140380859375, "extra": null}
+{"timestamp": 1769966883.9126186, "type": "UNAUTHORIZED_NODE", "id": "0x1800", "data_value": 27.97149658203125, "extra": null}
+{"timestamp": 1769966884.9140906, "type": "UNAUTHORIZED_NODE", "id": "0x1800", "data_value": 28.925260543823242, "extra": null}
+{"timestamp": 1769966896.4381378, "type": "FLOODING", "id": "0x191", "data_value": -3.704651355743408, "extra": {"delta": 0.26144862174987793, "limit": 1.6079999999999999}}
+{"timestamp": 1769966900.4622033, "type": "FLOODING", "id": "0x191", "data_value": -7.00241231918335, "extra": {"delta": 0.26107239723205566, "limit": 1.6079999999999999}}
+{"timestamp": 1769966904.486319, "type": "FLOODING", "id": "0x191", "data_value": -5.6741557121276855, "extra": {"delta": 0.26130056381225586, "limit": 1.6079999999999999}}
+{"timestamp": 1769966913.6923707, "type": "RANGE_VIOLATION", "id": "0x192", "data_value": -10.932229995727539, "extra": {"value": -10.932229995727539, "limits": [-9.0293, 9.4747]}}
+{"timestamp": 1769966915.7038417, "type": "RANGE_VIOLATION", "id": "0x192", "data_value": 11.42216968536377, "extra": {"value": 11.42216968536377, "limits": [-9.0293, 9.4747]}}
+{"timestamp": 1769966917.7162166, "type": "RANGE_VIOLATION", "id": "0x192", "data_value": -10.932229995727539, "extra": {"value": -10.932229995727539, "limits": [-9.0293, 9.4747]}}
+{"timestamp": 1769966930.6520312, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 59.290000915527344, "extra": {"value": 59.290000915527344, "limits": [0.23, 59.29]}}
+{"timestamp": 1769966931.1528263, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 59.290000915527344, "extra": {"value": 59.290000915527344, "limits": [0.23, 59.29]}}
+{"timestamp": 1769966931.6536617, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 59.290000915527344, "extra": {"value": 59.290000915527344, "limits": [0.23, 59.29]}}
+{"timestamp": 1769966932.1544862, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 59.290000915527344, "extra": {"value": 59.290000915527344, "limits": [0.23, 59.29]}}
+{"timestamp": 1769966932.6553617, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 59.290000915527344, "extra": {"value": 59.290000915527344, "limits": [0.23, 59.29]}}
+{"timestamp": 1769966933.1558485, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 59.290000915527344, "extra": {"value": 59.290000915527344, "limits": [0.23, 59.29]}}
+{"timestamp": 1769966933.656727, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 59.290000915527344, "extra": {"value": 59.290000915527344, "limits": [0.23, 59.29]}}
+{"timestamp": 1769966934.1576722, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 59.290000915527344, "extra": {"value": 59.290000915527344, "limits": [0.23, 59.29]}}
+{"timestamp": 1769966934.658597, "type": "RANGE_VIOLATION", "id": "0x100", "data_value": 59.290000915527344, "extra": {"value": 59.290000915527344, "limits": [0.23, 59.29]}}
+{"timestamp": 1769966940.7635098, "type": "FLOODING", "id": "0x100", "data_value": 0.23000000417232513, "extra": {"delta": 0.35601377487182617, "limit": 0.4}}
+{"timestamp": 1769966940.907845, "type": "FLOODING", "id": "0x100", "data_value": 35.603328704833984, "extra": {"delta": 0.14433526992797852, "limit": 0.4}}
+{"timestamp": 1769966941.2638266, "type": "FLOODING", "id": "0x100", "data_value": 0.23000000417232513, "extra": {"delta": 0.35598158836364746, "limit": 0.4}}
+{"timestamp": 1769966941.4087327, "type": "FLOODING", "id": "0x100", "data_value": 6.175127029418945, "extra": {"delta": 0.14490604400634766, "limit": 0.4}}
+{"timestamp": 1769966941.7645893, "type": "FLOODING", "id": "0x100", "data_value": 0.23000000417232513, "extra": {"delta": 0.35585665702819824, "limit": 0.4}}
+{"timestamp": 1769966941.9096196, "type": "FLOODING", "id": "0x100", "data_value": 50.359188079833984, "extra": {"delta": 0.14503026008605957, "limit": 0.4}}
+{"timestamp": 1769966942.2653491, "type": "FLOODING", "id": "0x100", "data_value": 0.23000000417232513, "extra": {"delta": 0.3557295799255371, "limit": 0.4}}
+{"timestamp": 1769966942.410433, "type": "FLOODING", "id": "0x100", "data_value": 28.27796745300293, "extra": {"delta": 0.14508390426635742, "limit": 0.4}}
+{"timestamp": 1769966990.514781, "type": "RANGE_VIOLATION", "id": "0x150", "data_value": 61.387001037597656, "extra": {"value": 61.387001037597656, "limits": [-56.218, 61.387]}}
+{"timestamp": 1769966991.525859, "type": "RANGE_VIOLATION", "id": "0x150", "data_value": 61.387001037597656, "extra": {"value": 61.387001037597656, "limits": [-56.218, 61.387]}}
+{"timestamp": 1769966992.53677, "type": "RANGE_VIOLATION", "id": "0x150", "data_value": 61.387001037597656, "extra": {"value": 61.387001037597656, "limits": [-56.218, 61.387]}}
+{"timestamp": 1769967194.374265, "type": "DEVIATION_STUCK", "id": "0x161", "data_value": 0.0, "extra": {"stuck_value": 0.0, "frames": 6}}
+{"timestamp": 1769967196.396677, "type": "DEVIATION_STUCK", "id": "0x161", "data_value": 0.0, "extra": {"stuck_value": 0.0, "frames": 7}}
+{"timestamp": 1769967198.419288, "type": "DEVIATION_STUCK", "id": "0x161", "data_value": 0.0, "extra": {"stuck_value": 0.0, "frames": 8}}
+{"timestamp": 1769967216.2475026, "type": "DEVIATION_STUCK", "id": "0x201", "data_value": 0.27720001339912415, "extra": {"stuck_value": 0.27720001339912415, "frames": 6}}
+{"timestamp": 1769967217.3491428, "type": "DEVIATION_STUCK", "id": "0x201", "data_value": 0.27720001339912415, "extra": {"stuck_value": 0.27720001339912415, "frames": 7}}
+{"timestamp": 1769967218.44985, "type": "DEVIATION_STUCK", "id": "0x201", "data_value": 0.27720001339912415, "extra": {"stuck_value": 0.27720001339912415, "frames": 8}}
+{"timestamp": 1769967219.5508773, "type": "DEVIATION_STUCK", "id": "0x201", "data_value": 0.27720001339912415, "extra": {"stuck_value": 0.27720001339912415, "frames": 9}}
+{"timestamp": 1769967220.6522408, "type": "DEVIATION_STUCK", "id": "0x201", "data_value": 0.27720001339912415, "extra": {"stuck_value": 0.27720001339912415, "frames": 10}}
+{"timestamp": 1769967221.7529845, "type": "DEVIATION_STUCK", "id": "0x201", "data_value": 0.27720001339912415, "extra": {"stuck_value": 0.27720001339912415, "frames": 11}}
+{"timestamp": 1769967222.854361, "type": "DEVIATION_STUCK", "id": "0x201", "data_value": 0.27720001339912415, "extra": {"stuck_value": 0.27720001339912415, "frames": 12}}

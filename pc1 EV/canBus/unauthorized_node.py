@@ -10,7 +10,8 @@ from datetime import datetime
 from colorama import Fore, Style, init
 
 # Configuration
-ROGUE_ID_UNAUTHORIZED = 0x1800 # An ID not in the new JSON list
+# This ID (6144) is > 0x7FF, so it will force Extended Frame logic automatically
+ROGUE_ID_UNAUTHORIZED = 0x1800 
 DEFAULT_JSON = "telemetry_full_standardized.json"
 
 # Logging Setup
@@ -51,10 +52,10 @@ def gen_data(target_id, file_path):
         # Fallback if ID not found
         min_lim, max_lim = -100.0, 100.0
     
-    # UPDATED: Generate Float
+    # Generate Float
     val = random.uniform(min_lim, max_lim)
     
-    # UPDATED: Pack as 4-byte Big Endian Float
+    # Pack as 4-byte Big Endian Float
     data_bytes = struct.pack('>f', val)
     full_data = list(data_bytes) + [0] * 4 # Pad remaining 4 bytes
     
@@ -63,7 +64,7 @@ def gen_data(target_id, file_path):
 def send_message(arbitration_id, interval, data_override=None, val_override=None):
     if data_override is not None:
         data = data_override
-        # Try to unpack value for logging, or use override if provided
+        # Try to unpack value for logging
         try:
             val_logged = struct.unpack('>f', bytearray(data[:4]))[0]
         except:
@@ -71,10 +72,13 @@ def send_message(arbitration_id, interval, data_override=None, val_override=None
     else:
         data, val_logged = gen_data(arbitration_id, DEFAULT_JSON)
 
+    # CRITICAL FIX: Handle Extended IDs for attacks
+    use_extended = arbitration_id > 0x7FF
+
     msg = can.Message(
         arbitration_id=arbitration_id,
         data=data,
-        is_extended_id=False
+        is_extended_id=use_extended
     )
     
     try:
@@ -86,7 +90,6 @@ def send_message(arbitration_id, interval, data_override=None, val_override=None
             f"{Fore.YELLOW}Interval={interval:.4f}s\n"
         )
 
-        # UPDATED: Log the rogue packet
         log_entry = {
             "timestamp": time.time(),
             "id": hex(arbitration_id),
@@ -123,7 +126,7 @@ def run_flood_mode(file_path):
         target_id = int(target_node['id'], 16)
         normal_interval = target_node['interval']
 
-    # UPDATED: Flood must be faster than normal interval. 
+    # Flood must be faster than normal interval. 
     # We set it to 10% of the normal interval (10x speed).
     flood_interval = normal_interval * 0.1
 
@@ -148,7 +151,7 @@ def run_timing_violation(file_path):
 
     try:
         while True:
-            # UPDATED: Send significantly slower than allowed (e.g. 2x interval)
+            # Send significantly slower than allowed (e.g. 2x interval)
             # to trigger "Missing Slot"
             interval = target_node['interval'] * 2.0
             print(f"{Fore.GREEN}Injection Rate: {interval:.4f}s (Too Slow)")
@@ -168,7 +171,7 @@ def run_bad_data(file_path):
     
     try:
         while True:
-            # UPDATED: Generate float outside the limits
+            # Generate float outside the limits
             # Either 10% below min or 10% above max
             if random.random() < 0.5:
                 bad_val = limit_min - (abs(limit_min) * 0.1) - 1.0
@@ -186,9 +189,9 @@ def run_bad_data(file_path):
         print("\nStopping.")
 
 def run_deviation_attack(file_path):
-    # UPDATED: Target a specific known sensor from the JSON (e.g., RunTime_s or Speed)
-    # Instead of hardcoding, we pick 0x100 (RunTime_s) if available, or random
+    # Try to target 0x100 (RunTime_s) if available, or random
     target_id = 0x100 
+    
     
     node_cfg = get_node_config(target_id, file_path)
     if not node_cfg:
@@ -203,9 +206,10 @@ def run_deviation_attack(file_path):
     
     print(f"{Fore.BLUE}Running Deviation Attack (Pinned High/Low) on {hex(target_id)}")
     
-    # Pin to the exact limit to trigger deviation check
-    pinned_val = random.choice([min_lim, max_lim])
-    
+    if random.choice([True, False]):
+        pinned_val = min_lim + (abs(min_lim) * 0.01)
+    else:
+        pinned_val = max_lim - (abs(max_lim) * 0.01)
     bad_bytes = struct.pack('>f', pinned_val)
     full_data = list(bad_bytes) + [0] * 4
 
@@ -220,24 +224,21 @@ def run_deviation_attack(file_path):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     
+    # Define attack modes
     group = parser.add_mutually_exclusive_group(required=True)
-    
-    group.add_argument("--unauth_id", action="store_true")
-    group.add_argument("--flood", metavar="FILE", type=str)
-    group.add_argument("--inject", metavar="FILE", type=str)
-    group.add_argument("--bad_data", metavar="FILE", type=str)
-    group.add_argument("--deviation", metavar="FILE", type=str)
+    group.add_argument("--unauth_id", action="store_true", help="Send from an unknown ID (0x1800)")
+    group.add_argument("--flood", action="store_true", help="Flood the bus with high frequency messages")
+    group.add_argument("--inject", action="store_true", help="Inject messages with slow timing (Missing Slot)")
+    group.add_argument("--bad_data", action="store_true", help="Inject values outside authorized range")
+    group.add_argument("--deviation", action="store_true", help="Inject pinned values to trigger deviation check")
+
+    # Define input file (optional, defaults to standard)
+    parser.add_argument("--input_file", default=DEFAULT_JSON, help="Path to telemetry JSON file")
     
     args = parser.parse_args()
 
-    # Pass the file path (or default) to the functions
-    file_to_use = DEFAULT_JSON
-    
-    # If a specific file arg was passed (e.g. --flood my_file.json), use it
-    if args.flood: file_to_use = args.flood
-    elif args.inject: file_to_use = args.inject
-    elif args.bad_data: file_to_use = args.bad_data
-    elif args.deviation: file_to_use = args.deviation
+    # Use the file provided or default
+    file_to_use = args.input_file
 
     if args.unauth_id:
         run_unauth_mode()

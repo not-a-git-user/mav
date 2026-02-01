@@ -18,11 +18,6 @@ valid_id_file = args.input_file
 verbose_level = args.verbose
 use_redis = args.redis
 
-SENSOR_COLORS = {
-    0x100: Fore.MAGENTA,
-    0x200: Fore.WHITE,
-    0x300: Fore.BLUE
-}
 
 r_client = None
 if use_redis:
@@ -200,7 +195,7 @@ def detect_node():
     with open(valid_id_file, encoding='utf-8') as f:
         data = json.load(f)
 
-    valid_nodes = {int(i['id'], 16): i for i in data}
+    valid_nodes = {int(node['id'], 16): node for node in data if 'id' in node}
 
     pipeline = [
         IDCheck(valid_nodes),
@@ -225,9 +220,9 @@ def detect_node():
             node_name = valid_nodes.get(msg.arbitration_id, {}).get('name', 'Unknown')
 
             if message_safe and verbose_level:
-                color = SENSOR_COLORS.get(msg.arbitration_id, Fore.GREEN)
+                # We simply hardcode Fore.GREEN here
                 print(
-                    f"{color}NOMINAL: \nAuthorized Node Allowed, \n" 
+                    f"{Fore.GREEN}NOMINAL: \nAuthorized Node Allowed, \n" 
                     f"Sensor: {node_name} ({hex(msg.arbitration_id)}), \n"
                     f"Data: {val:.6f} {Style.RESET_ALL}\n"
                 )

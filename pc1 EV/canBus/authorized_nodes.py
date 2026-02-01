@@ -8,11 +8,14 @@ import os
 import struct  # Required for packing floats
 from datetime import datetime
 from colorama import Fore, Style, init
+import argparse
 
-# Default input file
-INPUT_FILE = "telemetry_full_standardized.json"
+parser = argparse.ArgumentParser()
+parser.add_argument("--input_file", default="telemetry_full_standardized.json", help="Path to the telemetry JSON file")
+args = parser.parse_args()
 
-# Logging Setup
+INPUT_FILE = args.input_file
+
 LOG_DIR = "sent_logs"
 if not os.path.exists(LOG_DIR):
     os.makedirs(LOG_DIR)
@@ -28,12 +31,6 @@ except OSError:
     print("Can't bind to vcan0 interface")
     sys.exit(1)
 
-SENSOR_COLORS = {
-    0x100: Fore.MAGENTA,
-    0x200: Fore.WHITE,
-    0x300: Fore.BLUE
-}
-
 def log_to_file(entry):
     with log_lock:
         with open(LOG_FILE, "a") as f:
@@ -43,7 +40,7 @@ def sensors(id, name, interval, limits):
     min_l = limits[0]
     max_l = limits[1]
 
-    color = SENSOR_COLORS.get(id, Fore.WHITE)
+    color = Fore.WHITE
     
     while True:
         # 1. Generate a Float
