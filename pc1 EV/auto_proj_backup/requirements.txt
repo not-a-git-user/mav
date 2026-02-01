@@ -1,0 +1,7 @@
+dash
+dash-bootstrap-components
+requests
+python-dotenv
+PyYAML
+python-can
+colorama

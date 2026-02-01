@@ -1,0 +1,99 @@
+/* -------- Base -------- */
+body {
+    margin: 0;
+    background-color: #0b0f14;
+    color: #e5e7eb;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* -------- Page -------- */
+.page {
+    padding: 24px 32px;
+}
+
+/* -------- Headings -------- */
+h1 {
+    color: #f9fafb;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+p {
+    color: #9ca3af;
+    margin-top: 0;
+}
+
+/* -------- KPI Cards -------- */
+.kpi-row {
+    display: flex;
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.kpi-card {
+    background: linear-gradient(180deg, #111827, #0f172a);
+    border: 1px solid #1f2937;
+    border-radius: 10px;
+    padding: 16px 20px;
+    min-width: 200px;
+}
+
+.kpi-card div:first-child {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.kpi-card div:last-child {
+    font-size: 28px;
+    font-weight: 600;
+    color: #e5faff;
+}
+
+/* -------- Graph Layout -------- */
+.graph-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    margin-top: 8px;
+}
+
+/* -------- Section Headers -------- */
+h3 {
+    margin-top: 32px;
+    margin-bottom: 12px;
+    font-weight: 500;
+    color: #e5e7eb;
+}
+
+/* -------- Alerts -------- */
+.alert {
+    background-color: #7f1d1d;
+    border: none;
+    border-radius: 8px;
+    color: #fef2f2;
+    margin-bottom: 10px;
+}
+
+/* -------- AI Advisory -------- */
+pre {
+    background: linear-gradient(180deg, #111827, #0f172a);
+    border: 1px solid #1f2937;
+    border-radius: 10px;
+    padding: 16px;
+    color: #d1fae5;
+    white-space: pre-wrap;
+    font-size: 14px;
+}
+
+/* -------- Plotly Overrides -------- */
+.js-plotly-plot .plotly .modebar {
+    background: rgba(17, 24, 39, 0.9) !important;
+}
+
+.js-plotly-plot .plotly .modebar-btn path {
+    fill: #9ca3af !important;
+}
+
+.js-plotly-plot .plotly .modebar-btn:hover path {
+    fill: #38bdf8 !important;
+}
